@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: trinova-compass
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false   # set manually in Render dashboard, never in this file
+      - key: ANTHROPIC_MODEL
+        value: claude-sonnet-5
+      - key: MAX_TOKENS
+        value: "1024"
+    healthCheckPath: /api/health
