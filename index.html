@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Trinova Compass — AI Career Guide</title>
+<meta name="description" content="Trinova Compass: an AI-powered career guidance assistant." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <header class="app-header">
+    <div class="brand">
+      <svg class="compass-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="24" cy="24" r="20.5" stroke="currentColor" stroke-width="1.4"/>
+        <circle cx="24" cy="24" r="1.6" fill="currentColor"/>
+        <path d="M24 8L27 21L24 24L21 21L24 8Z" fill="currentColor"/>
+        <path d="M24 40L21 27L24 24L27 27L24 40Z" fill="var(--paper)" stroke="currentColor" stroke-width="1"/>
+        <text x="24" y="6" text-anchor="middle" font-size="4" fill="currentColor" font-family="IBM Plex Mono">N</text>
+      </svg>
+      <div class="brand-text">
+        <span class="eyebrow">Team Trinova</span>
+        <h1>Compass</h1>
+      </div>
+    </div>
+    <span class="tagline">Your bearings for the next career move</span>
+  </header>
+
+  <main class="chat-shell">
+    <div id="chatLog" class="chat-log" role="log" aria-live="polite">
+
+      <div class="msg msg-assistant intro-msg">
+        <div class="msg-label">COMPASS</div>
+        <div class="msg-bubble">
+          <p>Hi, I'm Compass. Tell me where you're headed and I'll help you find the route — resumes, interview prep, career pivots, or figuring out what to learn next.</p>
+        </div>
+      </div>
+
+      <div class="starter-row" id="starterRow">
+        <button class="chip" data-prompt="Can you review my resume if I paste the text?">Review my resume</button>
+        <button class="chip" data-prompt="I have an interview next week for a software engineering role. How should I prepare?">Interview prep</button>
+        <button class="chip" data-prompt="I'm not sure which career path fits me. Can you help me figure it out?">Find my path</button>
+        <button class="chip" data-prompt="What skills am I missing for a data analyst role, and how do I close the gap?">Skill gap check</button>
+      </div>
+
+    </div>
+
+    <form id="chatForm" class="chat-input-row" autocomplete="off">
+      <label for="chatInput" class="sr-only">Message Compass</label>
+      <textarea
+        id="chatInput"
+        rows="1"
+        placeholder="Ask about your career, resume, interview, or next step…"
+        required
+      ></textarea>
+      <button type="submit" id="sendBtn" aria-label="Send message">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+          <path d="M4 12L20 4L13 20L11 13L4 12Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </form>
+    <p class="disclaimer">Compass gives general guidance, not guaranteed outcomes. Double-check specifics with your career office.</p>
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
